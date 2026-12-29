@@ -1,3 +1,1 @@
-### Personal Account
-
-Managed by [@MmdUnion](https://github.com/MmdUnion).
+# Managed by [@MmdUnion](https://github.com/MmdUnion).
